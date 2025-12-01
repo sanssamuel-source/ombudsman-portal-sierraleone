@@ -1,0 +1,35 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Complaint {
+  id             String   @id @default(uuid())
+  referenceNo    String   @unique
+  title          String
+  description    String
+  category       String
+  ministry       String
+  officialName   String?
+  submitterName  String?
+  email          String?
+  phone          String?
+  location       String?
+  gpsLat         Float?
+  gpsLng         Float?
+  evidence       String?  // JSON array of file URLs
+  status         String   @default("SUBMITTED")
+  sentiment      String?  // POSITIVE/NEUTRAL/NEGATIVE
+  priority       String?  // LOW/MEDIUM/HIGH
+  blockchainHash String   @unique
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  
+  @@index([ministry])
+  @@index([status])
+  @@index([createdAt])
+}
