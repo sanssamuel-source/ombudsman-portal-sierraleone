@@ -53,21 +53,22 @@ Client runs on `http://localhost:5173`
 
 ### Team
 
-- [Your Name/Team Names]
+Samuel Lead Dev, Zara UI/UX   Tonny Project Manager
 
 ### Location
 
-- [Your Location]
+Kenema
 
 ### Repository
 
-- GitHub: [Repository URL]
+https://github.com/sanssamuel-source/ombudsman-portal-sierraleone
 
 ### Demo Videos
 
-- Presentation Video (3 min): [Link]
+- Presentation Video (3 min): https://www.loom.com/share/7f587f68f16d4d11a4e12e2efc8a4207
 - Technical Overview (3 min): [Link]
 
 ---
 
 Built with ❤️ for better governance and citizen empowerment
+
